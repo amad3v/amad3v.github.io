@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amad3v.github.io/arsu/sitemap-index.xml
