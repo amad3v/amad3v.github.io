@@ -1,4 +1,7 @@
+# Shared by the sites here: crawlers read it at the root only. A new site needs
+# its sitemap in the list below.
 User-agent: *
 Allow: /
 
 Sitemap: https://amad3v.github.io/arsu/sitemap-index.xml
+Sitemap: https://amad3v.github.io/faharis/sitemap-index.xml
