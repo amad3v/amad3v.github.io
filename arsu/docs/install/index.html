@@ -15,7 +15,7 @@ paru <span class="token parameter variable">-S</span> arsu-bin</code></pre></div
 <h3 id="debian-ubuntu-fedora-opensuse">Debian, Ubuntu, Fedora, openSUSE</h3>
 <p>Download the package for your distribution, <a href="https://github.com/amad3v/arsu/releases/download/v2.1.0/arsu_2.1.0_amd64.deb" target="_self">the <code>.deb</code></a> or <a href="https://github.com/amad3v/arsu/releases/download/v2.1.0/arsu-2.1.0-1.x86_64.rpm" target="_self">the <code>.rpm</code></a>, along with <a href="https://github.com/amad3v/arsu/releases/download/v2.1.0/SHA256SUMS" target="_self"><code>SHA256SUMS</code></a> and <a href="https://github.com/amad3v/arsu/releases/download/v2.1.0/SHA256SUMS.asc" target="_self"><code>SHA256SUMS.asc</code></a>, from the <a href="https://github.com/amad3v/arsu/releases/tag/v2.1.0" target="_blank" rel="noopener external">latest release<span class="sr-only"> (opens in a new tab)</span></a>. Then check it and install it:</p>
 <pre class="language-sh" data-language="sh"><code class="language-sh"><span class="token comment"># The signing key, once</span>
-<span class="token function">curl</span> <span class="token parameter variable">-sL</span> https://github.com/amad3v/arsu.gpg <span class="token operator">|</span> gpg <span class="token parameter variable">--import</span>
+<span class="token function">curl</span> <span class="token parameter variable">-sL</span> https://github.com/amad3v.gpg <span class="token operator">|</span> gpg <span class="token parameter variable">--import</span>
 
 <span class="token comment"># Check the signature, then the package</span>
 gpg <span class="token parameter variable">--verify</span> SHA256SUMS.asc SHA256SUMS
